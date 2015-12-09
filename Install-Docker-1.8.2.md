@@ -11,7 +11,7 @@ EOF
 yum -y -q install docker-engine-1.8.2
 ```
 
-Debian:
+Ubuntu:
 ```
 myRepo='http://apt.dockerproject.org/repo/pool/main/d/docker-engine'
 sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 \
